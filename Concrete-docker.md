@@ -1,6 +1,5 @@
 Welcome to the concrete-docker wiki!
 
-# concrete-docker
 
 This repository hosts content for running concrete5 CMS with MariaDB on docker. Docker compose is used to manage the containers
 
